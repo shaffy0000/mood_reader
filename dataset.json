@@ -1,0 +1,146 @@
+{
+  "urdu": {
+    "dukhi": {
+      "type": "verse",
+      "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "urdu": "بے شک مشکل کے ساتھ آسانی ہے۔",
+      "reference": "سورۃ الشرح 94:6",
+      "explanation": "یہ آیت ہمیں یقین دلاتی ہے کہ ہر مشکل کے ساتھ آسانی آتی ہے۔"
+    },
+    "pareshan": {
+      "type": "verse",
+      "arabic": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "urdu": "خبردار! اللہ کے ذکر سے دلوں کو اطمینان حاصل ہوتا ہے۔",
+      "reference": "سورۃ الرعد 13:28",
+      "explanation": "پریشانی میں دل کا سکون اللہ کے ذکر سے ملتا ہے۔"
+    },
+    "khush": {
+      "type": "hadith",
+      "arabic": "احْفَظِ اللَّهَ يَحْفَظْكَ",
+      "urdu": "اللہ کی حفاظت کا خیال رکھو، وہ تمہاری حفاظت کرے گا۔",
+      "reference": "ترمذی 2516",
+      "explanation": "خوشی میں بھی اللہ کو یاد رکھنا ضروری ہے۔"
+    },
+    "gussa": {
+      "type": "hadith",
+      "arabic": "لَا تَغْضَبْ",
+      "urdu": "غصہ نہ کرو۔",
+      "reference": "بخاری 6116",
+      "explanation": "غصہ ضبط کرنا مومن کی خوبی ہے۔"
+    },
+    "dar": {
+      "type": "verse",
+      "arabic": "إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوْا",
+      "urdu": "یقیناً اللہ ان کے ساتھ ہے جو تقویٰ اختیار کرتے ہیں۔",
+      "reference": "سورۃ النحل 16:128",
+      "explanation": "ڈر کی حالت میں اللہ پر بھروسہ رکھیں۔"
+    },
+    "umeed": {
+      "type": "verse",
+      "arabic": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+      "urdu": "اور جو اللہ پر بھروسہ کرے، وہ اس کے لیے کافی ہے۔",
+      "reference": "سورۃ الطلاق 65:3",
+      "explanation": "مایوسی کی بجائے اللہ سے امید رکھیں۔"
+    },
+    "tanha": {
+      "type": "verse",
+      "arabic": "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ",
+      "urdu": "وہ تمہارے ساتھ ہے جہاں کہیں بھی تم ہو۔",
+      "reference": "سورۃ الحدید 57:4",
+      "explanation": "تنہائی میں اللہ ہمیشہ ساتھ ہے۔"
+    },
+    "bechain": {
+      "type": "verse",
+      "arabic": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+      "urdu": "تم میرا ذکر کرو، میں تمہیں یاد کروں گا۔",
+      "reference": "سورۃ البقرہ 2:152",
+      "explanation": "بے چینی کو اللہ کے ذکر سے ختم کرو۔"
+    },
+    "shukar guzaar": {
+      "type": "verse",
+      "arabic": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "urdu": "اگر تم شکر ادا کرو گے تو میں نعمتیں بڑھا دوں گا۔",
+      "reference": "سورۃ ابراہیم 14:7",
+      "explanation": "شکر گزار انسان ہمیشہ کامیاب رہتا ہے۔"
+    },
+    "mayoos": {
+      "type": "verse",
+      "arabic": "لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ",
+      "urdu": "اللہ کی رحمت سے نا امید نہ ہو۔",
+      "reference": "سورۃ الزمر 39:53",
+      "explanation": "مایوسی کفر کی علامت ہے، امید رکھو۔"
+    }
+  },
+  "english": {
+    "sad": {
+      "type": "verse",
+      "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "urdu": "Indeed, with hardship comes ease.",
+      "reference": "Surah Ash-Sharh 94:6",
+      "explanation": "Every hardship is followed by ease."
+    },
+    "worried": {
+      "type": "verse",
+      "arabic": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "urdu": "Verily, in the remembrance of Allah do hearts find rest.",
+      "reference": "Surah Ar-Ra'd 13:28",
+      "explanation": "Peace lies in the remembrance of Allah."
+    },
+    "happy": {
+      "type": "hadith",
+      "arabic": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ",
+      "urdu": "He who does not thank people does not thank Allah.",
+      "reference": "Tirmidhi 1954",
+      "explanation": "Gratitude is a sign of faith."
+    },
+    "angry": {
+      "type": "hadith",
+      "arabic": "لَا تَغْضَبْ",
+      "urdu": "Do not get angry.",
+      "reference": "Bukhari 6116",
+      "explanation": "Controlling anger is a virtue."
+    },
+    "fearful": {
+      "type": "verse",
+      "arabic": "إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوْا",
+      "urdu": "Indeed, Allah is with those who fear Him.",
+      "reference": "Surah An-Nahl 16:128",
+      "explanation": "Trust Allah in fearful times."
+    },
+    "hopeful": {
+      "type": "verse",
+      "arabic": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+      "urdu": "Whoever relies upon Allah – He will suffice him.",
+      "reference": "Surah At-Talaq 65:3",
+      "explanation": "Never lose hope in Allah."
+    },
+    "lonely": {
+      "type": "verse",
+      "arabic": "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ",
+      "urdu": "He is with you wherever you are.",
+      "reference": "Surah Al-Hadid 57:4",
+      "explanation": "Allah is always with you, even when alone."
+    },
+    "anxious": {
+      "type": "verse",
+      "arabic": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+      "urdu": "Remember Me; I will remember you.",
+      "reference": "Surah Al-Baqarah 2:152",
+      "explanation": "Remembrance of Allah removes anxiety."
+    },
+    "grateful": {
+      "type": "verse",
+      "arabic": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "urdu": "If you are grateful, I will surely increase your favor.",
+      "reference": "Surah Ibrahim 14:7",
+      "explanation": "Gratitude brings more blessings."
+    },
+    "hopeless": {
+      "type": "verse",
+      "arabic": "لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ",
+      "urdu": "Do not despair of Allah’s mercy.",
+      "reference": "Surah Az-Zumar 39:53",
+      "explanation": "Allah’s mercy is greater than any sin."
+    }
+  }
+}
